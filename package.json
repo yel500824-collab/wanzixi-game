@@ -1,0 +1,19 @@
+{
+  "name": "wan-zixi-horror",
+  "version": "1.0.0",
+  "private": true,
+  "description": "晚自习 · 六月六日 — 中式校园心理恐怖解谜游戏（含同桌联机）",
+  "scripts": {
+    "start": "node server.js",
+    "build:single": "node tools/build_single.js",
+    "test:flow": "node _test/playthrough.js",
+    "test:sweep": "node _test/full_sweep.js",
+    "test:controls": "node _test/controls.js",
+    "test:helper": "node _test/helper_ui.js",
+    "test:coop": "node _test/coop_host_ui.js",
+    "test:three": "node _test/three_logic.js",
+    "test:mobile": "node _test/mobile_ui.js",
+    "test:netconfig": "node _test/net_config.js",
+    "test:server": "node _test/server_test.js"
+  }
+}
